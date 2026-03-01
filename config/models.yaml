@@ -1,0 +1,35 @@
+ollama:
+  host: http://localhost:11434
+  auth_token: ollama
+
+models:
+  code-generation:
+    model: qwen2.5-coder:14b
+    description: "Writing new code, boilerplate, functions"
+    timeout: 180
+  code-review:
+    model: qwen2.5-coder:14b
+    description: "Analyzing code for bugs, security, quality"
+    timeout: 120
+  testing:
+    model: qwen2.5-coder:7b
+    description: "Generating test cases and test analysis"
+    timeout: 120
+  file-exploration:
+    model: qwen2.5-coder:7b
+    description: "Searching, reading, summarizing files"
+    timeout: 90
+
+max_parallel: 2
+
+fallback:
+  enabled: true
+  model: haiku
+
+allowed_tools:
+  - Read
+  - Write
+  - Edit
+  - Bash
+  - Glob
+  - Grep
