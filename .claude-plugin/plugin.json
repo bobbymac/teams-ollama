@@ -1,0 +1,8 @@
+{
+  "name": "teams-ollama",
+  "version": "0.1.0",
+  "description": "Delegate coding tasks to local Qwen models via Ollama",
+  "author": {
+    "name": "bobbymac"
+  }
+}
